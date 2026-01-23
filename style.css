@@ -110,6 +110,43 @@ body {
 }
 
 /* Typography & Neon */
+
+/* Rainbow glow animation for title */
+@keyframes rainbow-glow {
+    0%, 100% {
+        color: #ff3333;
+        text-shadow: 0 0 10px #ff3333, 0 0 20px #ff3333, 0 0 40px #ff3333;
+    }
+    12.5% {
+        color: #ff9900;
+        text-shadow: 0 0 10px #ff9900, 0 0 20px #ff9900, 0 0 40px #ff9900;
+    }
+    25% {
+        color: #ffff00;
+        text-shadow: 0 0 10px #ffff00, 0 0 20px #ffff00, 0 0 40px #ffff00;
+    }
+    37.5% {
+        color: #00ff66;
+        text-shadow: 0 0 10px #00ff66, 0 0 20px #00ff66, 0 0 40px #00ff66;
+    }
+    50% {
+        color: #00f3ff;
+        text-shadow: 0 0 10px #00f3ff, 0 0 20px #00f3ff, 0 0 40px #00f3ff;
+    }
+    62.5% {
+        color: #0066ff;
+        text-shadow: 0 0 10px #0066ff, 0 0 20px #0066ff, 0 0 40px #0066ff;
+    }
+    75% {
+        color: #9900ff;
+        text-shadow: 0 0 10px #9900ff, 0 0 20px #9900ff, 0 0 40px #9900ff;
+    }
+    87.5% {
+        color: #ff00ff;
+        text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff, 0 0 40px #ff00ff;
+    }
+}
+
 h1.title {
     font-family: 'Orbitron', sans-serif;
     font-size: 5rem;
@@ -118,6 +155,7 @@ h1.title {
     margin-bottom: 3rem;
     color: var(--neon-blue);
     text-shadow: 0 0 10px var(--neon-blue), 0 0 20px var(--neon-blue), 0 0 40px var(--neon-blue);
+    animation: rainbow-glow 6s ease-in-out infinite;
 }
 
 .subtitle {
